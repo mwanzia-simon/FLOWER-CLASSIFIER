@@ -19,3 +19,6 @@ image_array = tf.keras.utils.img_to_array(image)
 
 # 5. Adding batch dimensions
 image_array = np.expand_dims(image_array,axis=0)
+
+# 6. Make predictions
+predictions = model.predict(image_array)
