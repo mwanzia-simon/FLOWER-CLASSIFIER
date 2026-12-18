@@ -27,6 +27,9 @@ validation_data = keras.utils.image_dataset_from_directory(
     batch_size=BATCH_SIZE
 )
 
+# 4.Get flower names
+class_names = train_data.class_names
+print(f"Flower Categories: {class_names}")
 
 
 
