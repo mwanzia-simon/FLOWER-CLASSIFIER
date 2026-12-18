@@ -9,7 +9,7 @@ class_names = ["daisy", "dandelion", "rose", "sunflower", "tulip"]
 
 # 3. loading a sample image
 image_path = "samples/test_image.jpg"
-image = tf.keras.utils.load_image(
+image = tf.keras.utils.load_img(
     image_path,
     target_size=(128,128)
 )
