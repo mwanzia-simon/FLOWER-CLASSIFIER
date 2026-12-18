@@ -17,6 +17,16 @@ train_data = keras.utils.image_dataset_from_directory(
     batch_size=BATCH_SIZE
 )
 
+# 3.Loading validation images
+validation_data = keras.utils.image_dataset_from_directory(
+    DATASET_PATH,
+    validation_split=0.2,
+    subset="validation",
+    seed=123,
+    image_size=IMAGE_SIZE,
+    batch_size=BATCH_SIZE
+)
+
 
 
 
