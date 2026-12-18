@@ -31,6 +31,11 @@ validation_data = keras.utils.image_dataset_from_directory(
 class_names = train_data.class_names
 print(f"Flower Categories: {class_names}")
 
+# 5.Normalize image pixels
+normalization = layers.Rescaling(1./255)
+
+
+
 
 
 
