@@ -1,5 +1,9 @@
 # Flower Classifier
 
+![Wildflower field banner](assets/flower-banner.jpg)
+
+A wide wildflower-field photo by [Levan Badzgaradze](https://unsplash.com/@levanbadzgaradze), sourced from [Unsplash](https://unsplash.com/photos/yellow-flower-field-under-blue-sky-during-daytime-xoeljsx5CD4).
+
 A TensorFlow/Keras image classification project that trains a convolutional neural network (CNN) to recognize five types of flowers:
 
 - Daisy
