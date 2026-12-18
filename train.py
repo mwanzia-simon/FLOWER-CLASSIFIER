@@ -34,6 +34,23 @@ print(f"Flower Categories: {class_names}")
 # 5.Normalize image pixels
 normalization = layers.Rescaling(1./255)
 
+# 6. Building a CNN model
+model = keras.Sequential([
+layers.Input(shape=(128, 128, 3)),
+normalization,
+
+layers.Conv2D(32, (3, 3), activation="relu"),
+layers.MaxPooling2D(),
+
+layers.Conv2D(64, (3, 3), activation="relu"),
+layers.MaxPooling2D(),
+
+layers.Flatten(),
+
+layers.Dense(128, activation="relu"),
+layers.Dense(len(class_names), activation="softmax")
+])
+
 
 
 
