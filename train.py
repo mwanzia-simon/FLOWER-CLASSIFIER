@@ -7,6 +7,18 @@ IMAGE_SIZE = (128,128)
 BATCH_SIZE = 16
 DATASET_PATH = "dataset"
 
+# 2.Loading training images
+train_data = keras.utils.image_dataset_from_directory(
+    DATASET_PATH,
+    validation_split=0.2,
+    subset="training",
+    seed=123,
+    image_size=IMAGE_SIZE,
+    batch_size=BATCH_SIZE
+)
+
+
+
 
 
 
