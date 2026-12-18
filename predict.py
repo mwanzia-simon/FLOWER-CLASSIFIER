@@ -22,3 +22,9 @@ image_array = np.expand_dims(image_array,axis=0)
 
 # 6. Make predictions
 predictions = model.predict(image_array)
+
+# 7. Get predicted category
+predicted_index = np.argmax(predictions[0])
+
+flower = class_names[predicted_index]
+confidence = predictions[0][predicted_index] * 100
