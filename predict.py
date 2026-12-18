@@ -28,3 +28,6 @@ predicted_index = np.argmax(predictions[0])
 
 flower = class_names[predicted_index]
 confidence = predictions[0][predicted_index] * 100
+
+print(f"Predicted flower: {flower}")
+print(f"Confidence: {confidence:.2f}%")
