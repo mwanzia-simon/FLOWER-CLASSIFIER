@@ -6,3 +6,6 @@ model = tf.keras.models.load_model("models/flower_classifier_model.keras")
 
 # 2. flower Categories
 class_names = ["daisy", "dandelion", "rose", "sunflower", "tulip"]
+
+# 3. loading a sample image
+image_path = "samples/test_image.jpg"
