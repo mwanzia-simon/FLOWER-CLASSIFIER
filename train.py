@@ -65,6 +65,11 @@ history = model.fit(
     epochs=10
 )
 
+# 9. Save the trained model
+model.save("models/flower_classifier_model.keras")
+
+print("Model succesifully trained and saved!")
+
 
 
 
