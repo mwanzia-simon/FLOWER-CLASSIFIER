@@ -58,6 +58,12 @@ model.compile(
     metrics=["accuracy"]
 )
 
+# 8. Train the model
+history = model.fit(
+    train_data,
+    validation_data=validation_data,
+    epochs=10
+)
 
 
 
