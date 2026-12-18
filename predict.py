@@ -16,3 +16,6 @@ image = tf.keras.utils.load_image(
 
 # 4. Converting the image to a numerical array
 image_array = tf.keras.utils.img_to_array(image)
+
+# 5. Adding batch dimensions
+image_array = np.expand_dims(image_array,axis=0)
