@@ -51,6 +51,15 @@ layers.Dense(128, activation="relu"),
 layers.Dense(len(class_names), activation="softmax")
 ])
 
+# 7. Compile the model
+model.compile(
+    optimizer="adam",
+    loss="sparse_categorical_crossentropy",
+    metrics=["accuracy"]
+)
+
+
+
 
 
 
